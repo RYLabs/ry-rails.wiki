@@ -17,9 +17,14 @@
   * `config.mailer_sender` in `config/initializers/devise.rb`
   * `config.action_mailer.default_url_options` in `config/environments/production.rb`
 # Components
-## Docker
-## RSpec
-## Devise
-## Pundit
-## GraphQL
-## Sideqik
+## Development
+* Docker
+## Testing
+* RSpec
+* FactoryBot
+## Security
+* Devise
+* Pundit
+## Server
+* GraphQL
+* Sideqik
