@@ -26,5 +26,6 @@
 * Devise
 * Pundit
 ## Server
+* Anyway Config
 * GraphQL
 * Sideqik
