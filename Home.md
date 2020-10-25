@@ -20,5 +20,6 @@
 ## Docker
 ## RSpec
 ## Devise
+## Pundit
 ## GraphQL
 ## Sideqik
